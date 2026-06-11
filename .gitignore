@@ -1,0 +1,197 @@
+# =============================================================================
+# Terraform
+# =============================================================================
+
+# Diretório de providers e módulos baixados (binários, pode ter centenas de MB)
+**/.terraform/
+
+# Arquivos de estado (contêm dados sensíveis: IDs de recursos, outputs, secrets)
+*.tfstate
+*.tfstate.backup
+*.tfstate.d/
+
+# Planos de execução (podem conter valores de variáveis sensíveis)
+*.tfplan
+*.tfplan.json
+
+# Arquivos de variáveis com valores reais (use *.tfvars.example no versionamento)
+*.tfvars
+*.tfvars.json
+!*.tfvars.example
+
+# Logs de crash do Terraform
+crash.log
+crash.*.log
+
+# Arquivos de override (usados localmente para sobrescrever configs)
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+
+# Configuração local do CLI do Terraform
+.terraformrc
+terraform.rc
+
+# =============================================================================
+# Kubernetes
+# =============================================================================
+
+# Arquivos kubeconfig (credenciais de acesso ao cluster)
+kubeconfig
+*.kubeconfig
+.kubeconfig
+
+# Manifests de Secrets (nunca versionar segredos em YAML)
+*-secret.yaml
+*-secret.yml
+secrets/
+
+# =============================================================================
+# Microserviços — Node.js / TypeScript
+# =============================================================================
+
+node_modules/
+dist/
+build/
+.npm/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+.pnp.js
+.yarn/cache
+.yarn/unplugged
+
+# =============================================================================
+# Microserviços — Python
+# =============================================================================
+
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.venv/
+venv/
+env/
+.env/
+*.egg-info/
+dist/
+.eggs/
+.mypy_cache/
+.pytest_cache/
+.ruff_cache/
+
+# =============================================================================
+# Microserviços — Go
+# =============================================================================
+
+# Binários compilados (nome igual ao módulo)
+/bin/
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+*.test
+*.out
+
+# =============================================================================
+# Microserviços — Java / Kotlin
+# =============================================================================
+
+target/
+*.class
+*.jar
+*.war
+*.ear
+.gradle/
+build/
+out/
+
+# =============================================================================
+# Docker
+# =============================================================================
+
+.docker/
+docker-compose.override.yml
+
+# =============================================================================
+# Credenciais e Segredos
+# =============================================================================
+
+.env
+.env.*
+!.env.example
+
+*.pem
+*.key
+*.p12
+*.p8
+credentials.json
+credentials*.json
+secrets.json
+secret.json
+service-account*.json
+*-sa-key.json
+
+# AWS credentials locais
+.aws/credentials
+
+# =============================================================================
+# Logs
+# =============================================================================
+
+*.log
+logs/
+
+# =============================================================================
+# IDEs e Editores
+# =============================================================================
+
+# VSCode (manter apenas extensões recomendadas e debug configs compartilhados)
+.vscode/*
+!.vscode/extensions.json
+!.vscode/launch.json
+!.vscode/settings.json
+
+# JetBrains (IntelliJ, GoLand, PyCharm, etc.)
+.idea/
+*.iml
+*.iws
+*.ipr
+
+# Vim / Neovim
+*.swp
+*.swo
+*~
+.netrwhist
+
+# =============================================================================
+# Sistema Operacional
+# =============================================================================
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+# Windows
+Thumbs.db
+ehthumbs.db
+desktop.ini
+$RECYCLE.BIN/
+
+# Linux
+.directory
+
+# =============================================================================
+# Temporários e Miscelânea
+# =============================================================================
+
+*.tmp
+*.temp
+*.bak
+*.orig
+.cache/
