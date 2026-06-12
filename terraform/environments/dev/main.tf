@@ -18,3 +18,10 @@ module "networking" {
   environment  = "dev"
   single_nat_gateway = true
 }
+
+module "cognito" {
+  source = "../../modules/cognito"
+
+  project_name = "multi-tenant-marketplace"
+  environment  = "dev"
+}
