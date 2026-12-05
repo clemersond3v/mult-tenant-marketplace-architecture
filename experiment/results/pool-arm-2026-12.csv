@@ -1,0 +1,3 @@
+timestamp,tenants,linhas,reps,configuracao,query_median_ms,query_stdev_ms,query_min_ms,query_max_ms,tabela_bytes,indice_bytes
+2026-12-05T18:44:44,10000,200000,30,pool_com_indice,1.739,0.681,1.277,5.02,25239552,10108928
+2026-12-05T18:44:46,10000,200000,30,pool_sem_indice,64.026,31.195,51.478,214.69,25239552,8454144
