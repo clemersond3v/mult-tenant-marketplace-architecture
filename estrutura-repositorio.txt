@@ -1,0 +1,39 @@
+mult-tenant-marketplace-architecture/
+├── .gitignore
+├── docs/
+│   ├── adr/
+│   │   ├── ADR-001-tenant-isolation.md
+│   │   ├── ADR-002-VPC-network-topology.md
+│   │   └── ADR-003-indentity-authentication-strategy.md
+│   └── diagrams/
+├── k8s/
+│   ├── manifests/
+│   └── namespaces/
+├── services/
+│   ├── catalog/
+│   ├── identity/
+│   └── scheduling/
+└── terraform/
+    ├── environments/
+    │   └── dev/
+    │       ├── .terraform.lock.hcl
+    │       ├── main.tf
+    │       ├── terraform.tfstate
+    │       └── terraform.tfstate.backup
+    └── modules/
+        ├── aurora/
+        │   ├── main.tf
+        │   ├── outputs.tf
+        │   └── variables.tf
+        ├── cognito/
+        │   ├── main.tf
+        │   ├── outputs.tf
+        │   └── variables.tf
+        ├── dynamodb/
+        ├── eks/
+        ├── networking/
+        │   ├── main.tf
+        │   ├── outputs.tf
+        │   └── variables.tf
+        ├── opensearch/
+        └── rds/

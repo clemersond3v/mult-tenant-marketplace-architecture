@@ -1,0 +1,1 @@
+Vale um registro rápido antes de seguir: anote em algum lugar que a versão do engine é 17.11 e a classe é db.t4g.medium. Esses dois valores, mais a região us-east-1, compõem a descrição do ambiente na Metodologia e no primeiro marcador [A COMPLETAR] da seção do experimento.

@@ -6,6 +6,7 @@
 **/.terraform/
 
 # Arquivos de estado (contêm dados sensíveis: IDs de recursos, outputs, secrets)
+*.tfstate.*
 *.tfstate
 *.tfstate.backup
 *.tfstate.d/
